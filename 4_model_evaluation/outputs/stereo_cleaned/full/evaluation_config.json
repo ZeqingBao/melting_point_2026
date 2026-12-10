@@ -1,0 +1,18 @@
+{
+  "split_scheme": "stereo_cleaned",
+  "training_variant": "full",
+  "model_types": [
+    "LGB"
+  ],
+  "training_regimes": [
+    "L",
+    "H",
+    "All"
+  ],
+  "final_fit_mode": "train_plus_validation",
+  "test_used_for": "final_evaluation_only",
+  "feature_list": "2_feature_engineering/outputs/stereo_cleaned/selected_features.csv",
+  "feature_count": 1690,
+  "model_directory": "3_model_development/models/stereo_cleaned/full",
+  "test_input": "2_feature_engineering/outputs/stereo_cleaned/selected_features/test_selected_features.parquet"
+}
