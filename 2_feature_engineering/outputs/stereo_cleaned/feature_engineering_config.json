@@ -1,0 +1,86 @@
+{
+  "split_scheme": "stereo_cleaned",
+  "dataset": "0_data/outputs/combined_data.parquet",
+  "dataset_sha256": "88f58289296eb3193475e2adf855b08813f60311839819ac3e40da8bf8b3f360",
+  "feature_blocks": [
+    "rdkit2d",
+    "maccs",
+    "ecfp4_bit",
+    "chemberta2_mtr",
+    "graph_emb"
+  ],
+  "random_state": 2026,
+  "mp_column": "MP",
+  "high_mp_threshold_C": 250.0,
+  "binary_variance_threshold": 0.01,
+  "continuous_variance_threshold": 1e-12,
+  "correlation_threshold": 0.9,
+  "correlation_rule": "greedy_abs_target_pearson",
+  "mi_neighbors": 3,
+  "nan_policy": "drop_high_missing_columns_and_rare_rows",
+  "rare_missing_fraction": 0.0001,
+  "selection_fit_data": "train_only",
+  "k_selection_data": "fixed_validation",
+  "candidate_K": [
+    20,
+    50,
+    100,
+    200,
+    422,
+    845,
+    1183,
+    1690
+  ],
+  "k_selection_model": {
+    "type": "LGBMRegressor",
+    "n_estimators": 300,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "random_state": 2026
+  },
+  "selected_K": 1690,
+  "selected_feature_count": 1690,
+  "test_used": false,
+  "final_model_fit": false,
+  "representation_settings": {
+    "rdkit2d": {
+      "source": "rdkit.Chem.Descriptors.descList",
+      "descriptors_generated": 217
+    },
+    "maccs": {
+      "n_bits": 167
+    },
+    "ecfp4_bit": {
+      "radius": 2,
+      "n_bits": 2048,
+      "use_chirality": true,
+      "use_bond_types": true
+    },
+    "chemberta2_mtr": {
+      "checkpoint": "DeepChem/ChemBERTa-77M-MTR",
+      "max_length": 256,
+      "pooling": "attention-mask mean of the final hidden layer",
+      "fine_tuned": false
+    }
+  },
+  "representation_cache_sha256": {
+    "rdkit2d": "0c6c43993e8f73d6f5a82e1dd054e7b8ebd3c1d598537ffa5753cd38b91feab7",
+    "maccs": "f9472a72bb19429af7a6e16bf9cd7e7771a9663235a8bfc9abc3879333871527",
+    "ecfp4_bit": "51de570229d650810c5200cf91b659f0d74fb9d29c8bd7aadb3f30abdd386ce3",
+    "chemberta2_mtr": "a8b0171d1444fa0bf05f6653dd4981cc8709ca29ba3ee62cf774737f3486c3aa"
+  },
+  "package_versions": {
+    "python": "3.11.13",
+    "rdkit": "2025.3.6",
+    "numpy": "2.3.1",
+    "pandas": "2.3.1",
+    "scikit-learn": "1.7.1",
+    "lightgbm": "4.6.0",
+    "torch": "2.14.0",
+    "transformers": "5.17.0"
+  },
+  "graph_embedding_source": "0_data/outputs/combined_data_graph_embeddings.csv.gz",
+  "graph_embedding_sha256": "da7183e6659b8365845c5be4a582d221ddad57a334009f8192de20e6c4562bf7",
+  "graph_embedding_dimension": 512,
+  "graph_embedding_provenance": "external graph model, not trained with MP labels; independent of this split"
+}

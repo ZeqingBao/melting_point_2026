@@ -1,0 +1,6 @@
+Representation,Original,After_variance,After_correlation,Selected,Removed_by_variance,Removed_by_correlation,Retained_after_correlation_percent
+RDKit2D,205,202,166,166,3,36,80.98
+MACCS,167,141,120,120,26,21,71.86
+ECFP4_bit,2048,742,731,731,1306,11,35.69
+ChemBERTa2_MTR,384,384,380,380,0,4,98.96
+GraphEmb,512,512,293,293,0,219,57.23

@@ -1,0 +1,4 @@
+Split,Rows_before_feature_filter,Rows_with_invalid_SMILES,Rows_with_rare_NaN,Rows_with_remaining_feature_NaN,Rows_dropped,Rows_after
+train,166280,0,0,0,0,166280
+validation,55427,0,0,0,0,55427
+test,55427,0,0,0,0,55427
