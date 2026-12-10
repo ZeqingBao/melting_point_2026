@@ -1,0 +1,9 @@
+Split,MP_class,Compounds,Percent_within_split,Total_compounds_in_split,Train_fraction,Validation_fraction,Test_fraction,High_MP_threshold_C,Random_state,Split_method,Split_scheme,Input_compounds,Input_file,Input_SHA256
+all,low,255724,92.2744953704706,277134,0.6,0.2,0.2,250.0,2026,stratified_random_60_20_20,stereo_cleaned,277134,0_data/outputs/combined_data.parquet,88f58289296eb3193475e2adf855b08813f60311839819ac3e40da8bf8b3f360
+all,high,21410,7.725504629529397,277134,0.6,0.2,0.2,250.0,2026,stratified_random_60_20_20,stereo_cleaned,277134,0_data/outputs/combined_data.parquet,88f58289296eb3193475e2adf855b08813f60311839819ac3e40da8bf8b3f360
+train,low,153434,92.27447678614385,166280,0.6,0.2,0.2,250.0,2026,stratified_random_60_20_20,stereo_cleaned,277134,0_data/outputs/combined_data.parquet,88f58289296eb3193475e2adf855b08813f60311839819ac3e40da8bf8b3f360
+train,high,12846,7.725523213856146,166280,0.6,0.2,0.2,250.0,2026,stratified_random_60_20_20,stereo_cleaned,277134,0_data/outputs/combined_data.parquet,88f58289296eb3193475e2adf855b08813f60311839819ac3e40da8bf8b3f360
+validation,low,51145,92.27452324679308,55427,0.6,0.2,0.2,250.0,2026,stratified_random_60_20_20,stereo_cleaned,277134,0_data/outputs/combined_data.parquet,88f58289296eb3193475e2adf855b08813f60311839819ac3e40da8bf8b3f360
+validation,high,4282,7.72547675320692,55427,0.6,0.2,0.2,250.0,2026,stratified_random_60_20_20,stereo_cleaned,277134,0_data/outputs/combined_data.parquet,88f58289296eb3193475e2adf855b08813f60311839819ac3e40da8bf8b3f360
+test,low,51145,92.27452324679308,55427,0.6,0.2,0.2,250.0,2026,stratified_random_60_20_20,stereo_cleaned,277134,0_data/outputs/combined_data.parquet,88f58289296eb3193475e2adf855b08813f60311839819ac3e40da8bf8b3f360
+test,high,4282,7.72547675320692,55427,0.6,0.2,0.2,250.0,2026,stratified_random_60_20_20,stereo_cleaned,277134,0_data/outputs/combined_data.parquet,88f58289296eb3193475e2adf855b08813f60311839819ac3e40da8bf8b3f360
