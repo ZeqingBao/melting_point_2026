@@ -1,0 +1,13 @@
+{
+  "split_scheme": "stereo_cleaned",
+  "training_variant": "balanced",
+  "model_type": "LGB",
+  "data_regime": "All",
+  "final_fit_mode": "train_plus_validation",
+  "train_rows_used": 25692,
+  "validation_rows_used": 8564,
+  "final_fit_rows": 34256,
+  "selected_feature_count": 1690,
+  "random_state": 2026,
+  "test_used": false
+}

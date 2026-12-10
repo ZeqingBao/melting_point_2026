@@ -1,0 +1,31 @@
+{
+  "run_id": "20261117_042109",
+  "split_scheme": "stereo_cleaned",
+  "training_variant": "full",
+  "model_type": "LGB",
+  "data_regime": "L",
+  "n_bayes_trials": 20,
+  "train_compounds": 153434,
+  "validation_compounds": 51145,
+  "default_validation_metrics": {
+    "RMSE": 36.636270929084354,
+    "MAE": 28.868393259174915,
+    "R2": 0.5215631682313449
+  },
+  "best_params": {
+    "colsample_bytree": 0.4,
+    "learning_rate": 0.05512753377756557,
+    "max_depth": 12,
+    "min_child_samples": 21,
+    "n_estimators": 500,
+    "num_leaves": 300,
+    "reg_alpha": 0.01582182294178147,
+    "reg_lambda": 1e-05,
+    "subsample": 0.6
+  },
+  "best_validation_row": {
+    "Trial": 13,
+    "Validation_RMSE": 33.842865183739136,
+    "Parameters": "{\"colsample_bytree\": 0.4, \"learning_rate\": 0.05512753377756557, \"max_depth\": 12, \"min_child_samples\": 21, \"n_estimators\": 500, \"num_leaves\": 300, \"reg_alpha\": 0.01582182294178147, \"reg_lambda\": 1e-05, \"subsample\": 0.6}"
+  }
+}

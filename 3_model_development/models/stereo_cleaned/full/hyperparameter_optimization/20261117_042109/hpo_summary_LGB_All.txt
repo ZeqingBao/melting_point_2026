@@ -1,0 +1,8 @@
+=== LGB_All ===
+Train compounds: 166,280; validation compounds: 55,427
+Default validation metrics: {'RMSE': 40.83191342553457, 'MAE': 31.486642815632532, 'R2': 0.5812064643071144}
+Best parameters: {'colsample_bytree': 0.5586619020762866, 'learning_rate': 0.0622179657722014, 'max_depth': 12, 'min_child_samples': 50, 'n_estimators': 484, 'num_leaves': 300, 'reg_alpha': 10.0, 'reg_lambda': 1e-05, 'subsample': 0.7242881847905911}
+
+Best Bayesian-search row:
+ Trial  Validation_RMSE                                                                                                                                                                                                                               Parameters
+    20        37.176192 {"colsample_bytree": 0.5586619020762866, "learning_rate": 0.0622179657722014, "max_depth": 12, "min_child_samples": 50, "n_estimators": 484, "num_leaves": 300, "reg_alpha": 10.0, "reg_lambda": 1e-05, "subsample": 0.7242881847905911}
