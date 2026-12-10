@@ -1,0 +1,54 @@
+{
+  "split_scheme": "stereo_cleaned",
+  "model_type": "LGB",
+  "final_fit_mode": "train_plus_validation",
+  "feature_count": 1690,
+  "representation_blocks": [
+    "rdkit2d",
+    "maccs",
+    "ecfp4_bit",
+    "chemberta2_mtr",
+    "graph_emb"
+  ],
+  "models": {
+    "L": {
+      "run": "full",
+      "regime": "L",
+      "test_subset": "low",
+      "model_directory": "3_model_development/models/stereo_cleaned/full"
+    },
+    "H": {
+      "run": "full",
+      "regime": "H",
+      "test_subset": "high",
+      "model_directory": "3_model_development/models/stereo_cleaned/full"
+    },
+    "All": {
+      "run": "full",
+      "regime": "All",
+      "test_subset": "all",
+      "model_directory": "3_model_development/models/stereo_cleaned/full"
+    },
+    "L_undersampled": {
+      "run": "balanced",
+      "regime": "L",
+      "test_subset": "low",
+      "model_directory": "3_model_development/models/stereo_cleaned/balanced"
+    },
+    "All_balanced": {
+      "run": "balanced",
+      "regime": "All",
+      "test_subset": "all",
+      "model_directory": "3_model_development/models/stereo_cleaned/balanced"
+    }
+  },
+  "shap_rows_per_test_subset": {
+    "low": 51145,
+    "high": 4282,
+    "all": 55427
+  },
+  "shap_sampling": "none (entire test subset per model)",
+  "top_n": 20,
+  "random_state": 2026,
+  "test_input": "2_feature_engineering/outputs/stereo_cleaned/selected_features/test_selected_features.parquet"
+}

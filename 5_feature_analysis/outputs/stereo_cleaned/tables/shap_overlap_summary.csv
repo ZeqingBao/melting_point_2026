@@ -1,0 +1,7 @@
+Model_pair,Top_N,N_shared,Jaccard,Shared_features
+L vs H,10,2,0.1111111111111111,"rdkit2d_NumHDonors, rdkit2d_NumRotatableBonds"
+L vs H,20,5,0.14285714285714285,"ecfp4_bit_0314, maccs_155, rdkit2d_FractionCSP3, rdkit2d_NumHDonors, rdkit2d_NumRotatableBonds"
+L_undersampled vs H,10,3,0.17647058823529413,"ecfp4_bit_0314, rdkit2d_NumHDonors, rdkit2d_NumRotatableBonds"
+L_undersampled vs H,20,6,0.17647058823529413,"ecfp4_bit_0314, maccs_155, rdkit2d_FractionCSP3, rdkit2d_Kappa3, rdkit2d_NumHDonors, rdkit2d_NumRotatableBonds"
+L vs L_undersampled,10,8,0.6666666666666666,"graph_emb_159, graph_emb_484, maccs_101, maccs_155, rdkit2d_BertzCT, rdkit2d_NumHDonors, rdkit2d_NumRotatableBonds, rdkit2d_TPSA"
+L vs L_undersampled,20,15,0.6,"ecfp4_bit_0314, ecfp4_bit_1088, graph_emb_159, graph_emb_172, graph_emb_484, maccs_101, maccs_126, maccs_131, maccs_155, rdkit2d_BertzCT, rdkit2d_FractionCSP3, rdkit2d_NumHDonors, rdkit2d_NumRotatableBonds, rdkit2d_SMR_VSA10, rdkit2d_TPSA"
