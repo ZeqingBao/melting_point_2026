@@ -1,6 +1,13 @@
+# macOS
 .DS_Store
-.DS_Store
-.DS_Store
-.DS_Store
-.DS_Store
-/0_data/outputs/combined_data_SingleViews_embeddings.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor and tool settings (machine-specific)
+.vscode/
+.codex/

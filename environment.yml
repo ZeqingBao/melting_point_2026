@@ -1,20 +1,25 @@
+# Environment used to produce the results in this repository (stages 0-5).
+# Versions are pinned to the ones the results were generated with (macOS, Apple silicon).
 name: melting_point
 channels:
+  - conda-forge
   - defaults
 dependencies:
-  - pandas
-  - python=3.11
-  - pytorch
-  - torchvision
-  - torchaudio
-  - ipykernel
-  - scikit-learn
-  - optuna
-  - pathlib
-  - scikit-optimize
-  - seaborn
-  - kneed
-  - rdkit
-  - plotly
-  - imbalanced-learn
-  - xgboost
+  - python=3.11.13
+  - ipykernel=6.30.1
+  - numpy=2.3.1
+  - pandas=2.3.1
+  - scipy=1.16.0
+  - scikit-learn=1.7.1
+  - scikit-optimize=0.10.2
+  - rdkit=2025.03.6
+  - matplotlib-base=3.10.5
+  - seaborn=0.13.2
+  - joblib=1.5.1
+  - pip
+  - pip:
+      - lightgbm==4.6.0
+      - shap==0.50.0
+      - pyarrow==23.0.0
+      - torch==2.14.0
+      - transformers==5.17.0
